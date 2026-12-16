@@ -1,4 +1,4 @@
-# Folio Â· full posts as quote cards
+# Folio · full posts as quote cards
 
 Folio turns a post link from X (Twitter) into a beautiful quote image that contains the **complete** text of the post, including long posts. Paste a link, pick a style, then save or share a PNG or JPEG.
 
@@ -7,9 +7,9 @@ It is a static web app (PWA): no server, no accounts, no analytics and no tracki
 ## Use
 
 1. In the X app, tap **Share** on a post and choose **Copy link**.
-2. Open Folio and tap **Paste** (or paste into the field). Folio accepts `x.com`, `twitter.com`, `mobile.x.com`, `/i/status/â€¦` links and links with `?s=â€¦` parameters.
-3. Choose a theme (Cotton, Midnight, Folio, Dusk, Garden), a size (Square 1080Ã—1080, Portrait 4:5, Story 1080Ã—1920, Auto height), serif or sans type, and what to show: avatar, date, metrics, attached image, quoted post, link and an optional watermark (off by default).
-4. Tap **Share / Save** to open the share sheet (on iPhone: *Save Image*, AirDrop, Messages, â€¦) or **Download**.
+2. Open Folio and tap **Paste** (or paste into the field). Folio accepts `x.com`, `twitter.com`, `mobile.x.com`, `/i/status/…` links and links with `?s=…` parameters.
+3. Choose a theme (Cotton, Midnight, Folio, Dusk, Garden), a size (Square 1080×1080, Portrait 4:5, Story 1080×1920, Auto height), serif or sans type, and what to show: avatar, date, metrics, attached image, quoted post, link and an optional watermark (off by default).
+4. Tap **Share / Save** to open the share sheet (on iPhone: *Save Image*, AirDrop, Messages, …) or **Download**.
 
 If a post cannot be fetched, choose **Write a card by hand** or open **Edit text & details** to change the text, name, handle, date, avatar (URL or photo from your library), verified badge and image.
 
@@ -21,7 +21,7 @@ The site is static, so the browser calls public services directly (all of them s
 
 1. **FxTwitter API**: `https://api.fxtwitter.com/status/<id>`. Full text including long posts, author, avatar, verification, date, counts, media and quoted posts.
 2. **VxTwitter API**: `https://api.vxtwitter.com/<user>/status/<id>`. Full text, but no verification badge. It sometimes refuses requests depending on the user agent.
-3. **X oEmbed** (JSONP): `https://publish.twitter.com/oembed?url=â€¦&callback=â€¦`. Text, author and date only. Long posts may be shortened, and Folio warns you when that happens.
+3. **X oEmbed** (JSONP): `https://publish.twitter.com/oembed?url=…&callback=…`. Text, author and date only. Long posts may be shortened, and Folio warns you when that happens.
 4. **Manual**: type or edit everything yourself.
 
 Avatars and images load from `pbs.twimg.com` with CORS, so the canvas can be exported. If an avatar fails, Folio draws an initials circle instead.
