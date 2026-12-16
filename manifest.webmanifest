@@ -1,17 +1,52 @@
-Folio
-POSTS, SET IN TYPE
-Install
-
-QUOTE CARDS FROM POSTS
-
-Every word of the post, set like a page.
-
-Paste a link from X. Folio fetches the complete text, even long posts, and sets it as a card you can save or share.
-
-Paste
-Create
-x.com · twitter.com · mobile links
-Try a sample
-Write a card by hand
-Folio runs entirely in your browser. No accounts, no analytics, no tracking.
-Posts are fetched through public embed services only when you ask. Recent links stay on this device.
+{
+  "name": "Folio Â· full posts as quote cards",
+  "short_name": "Folio",
+  "description": "Turn a post link into a shareable quote image with the full text.",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ECE6DA",
+  "theme_color": "#ECE6DA",
+  "categories": [
+    "utilities",
+    "photo",
+    "social"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
